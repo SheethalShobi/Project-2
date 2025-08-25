@@ -1,0 +1,26 @@
+version: "3.8"
+services:
+  flight-service:
+    build: ./flight-service
+    ports:
+      - "4101:4101"
+
+  hotel-service:
+    build: ./hotel-service
+    ports:
+      - "4102:4102"
+
+  user-service:
+    build: ./user-service
+    ports:
+      - "4103:8080"
+
+  payment-service:
+    build: ./payment-service
+    ports:
+      - "4104:4104"
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "5173:5173"
